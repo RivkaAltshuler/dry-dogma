@@ -18,7 +18,7 @@ Yet these anti-redundancy principles originated as pragmatic heuristics for a sp
 
 Communication between the two constitutes a noisy channel in the classic information-theoretic sense. In information theory, reliable transmission across a noisy medium requires intentional redundancy—such as parity checks—paired with an error-correcting protocol to detect and resolve inconsistencies.
 
-## Our Approach
+## The Approach
 
 Reactive programming can serve as a protocol for error detection and correction, analogous to error-correcting codes in information theory.
 
