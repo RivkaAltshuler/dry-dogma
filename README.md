@@ -10,13 +10,13 @@ The emergence of AI agents—systems that "think" in natural language and attemp
 
 ### Redundancy
 
-A central tension between the two lies in how they handle repetition. Natural-language interaction is inherently redundant and ambiguous, whereas software engineering principles such as DRY (*Don't Repeat Yourself*) and code reuse treat redundancy as undesirable.
+A central tension between human cognition and rigid software interfaces lies in how they handle repetition. Natural-language interaction is inherently redundant and ambiguous, whereas software engineering principles such as DRY (*Don't Repeat Yourself*) and code reuse treat redundancy as undesirable.
 
 Yet these anti-redundancy principles originated as pragmatic heuristics for a specific human limitation: the difficulty of maintaining manual consistency across a codebase.
 
 ### Noisy Channel
 
-Communication between the two constitutes a noisy channel in the classic information-theoretic sense. In information theory, reliable transmission across a noisy medium requires intentional redundancy—such as parity checks—paired with an error-correcting protocol to detect and resolve inconsistencies.
+Communication between human cognition and software interfaces constitutes a noisy channel in the classic information-theoretic sense. In information theory, reliable transmission across a noisy medium requires intentional redundancy—such as parity checks—paired with an error-correcting protocol to detect and resolve inconsistencies.
 
 ## The Approach
 
